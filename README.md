@@ -254,11 +254,11 @@ instruct = load_dataset("kishormorol/researchscope-papers",
   workflows/
     backfill.yml                 # manual historical paper backfill
     conference-backfill.yml      # backfill conference catalogs
-    conference-sync.yml          # monthly conference sync
+    conference-sync.yml          # monthly conference and journal sync
     deploy.yml                   # publish the site to GitHub Pages
     discord-potd.yml             # send Paper of the Day to Discord
     hf-space.yml                 # sync the Hugging Face Space
-    journal-sync.yml             # refresh journal data
+    journal-sync.yml             # manual journal sync
     pipeline.yml                 # daily arXiv pipeline
     register-sections-config.yml  # register dataset configuration on Hugging Face
     sections.yml                 # build the section fine-tuning dataset
@@ -277,11 +277,14 @@ backend/                         # FastAPI REST API (deployed on Railway)
       auth.py                    # user registration, login and account
       chat.py                    # conversations and streamed chat responses
       favourites.py              # saved papers
-      paper_documents.py         # document preparation and retrieval
+      paper_documents.py         # document preparation and status
       papers.py                  # papers, conferences and journals
       pipeline.py                # pipeline trigger endpoint
       search.py                  # PostgreSQL full-text search
-    services/                    # chat, paper documents and supporting services
+    services/                    # selected chat and document services
+      chat_service.py            # orchestrate chat responses
+      document_service.py        # prepare paper documents
+      retrieval_service.py       # retrieve relevant document chunks
   migrations/                    # database migration scripts
   requirements.txt
   railway.toml
