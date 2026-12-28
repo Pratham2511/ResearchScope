@@ -9802,9 +9802,6 @@
       "Qianzi Hou",
       "Qing Gu",
       "Bin Chong",
-      "Ivica Nikolic",
-      "Teodora Baluta",
-      "Prateek Saxena",
       "Zhu, Yuqicheng",
       "Potyka, Nico",
       "Pan, Jiarong",
@@ -9974,12 +9971,12 @@
       "Bao-Liang Lu",
       "Kapparad, Pranav",
       "Mohan, Biju R",
-      "Yu Fu",
-      "Seongho Son",
-      "Ilija Bogunovic",
       "Adarsh Vatsa",
       "Bethel Hall",
       "William Eiers",
+      "Yu Fu",
+      "Seongho Son",
+      "Ilija Bogunovic",
       "Xu, Nan",
       "Ma, Xuezhe",
       "Cegin, Jan",
@@ -10154,16 +10151,6 @@
       "Dawei Dai",
       "Xianglin Hou",
       "Shilin Zhao",
-      "Qingru Zhang",
-      "Liang Qiu",
-      "Zhenghao Xu",
-      "Tianyi Liu",
-      "Shiyang Li",
-      "Rongzhi Zhang",
-      "Lihong Li",
-      "Bing Yin",
-      "Jianshu Chen",
-      "Haoming Jiang",
       "Sergio Burdisso",
       "Esaú Villatoro-Tello",
       "Dairazalia Sánchez-Cortés",
@@ -10851,10 +10838,6 @@
       "Ayushi Pandey",
       "Pamir Gogoi",
       "Kevin Tang",
-      "Austin C. Kozlowski",
-      "Andrei Boutyline",
-      "Dylan Hillier",
-      "Cheston Tan",
       "Lin Liu",
       "Ziying Song",
       "Wu Yang",
@@ -10862,6 +10845,8 @@
       "Yunzhi Zhuge",
       "Shuai Tao",
       "Wulong Liu",
+      "Austin C. Kozlowski",
+      "Andrei Boutyline",
       "Snegirev, Artem",
       "Tikhonova, Maria",
       "Anna, Maksimova",
@@ -14037,7 +14022,6 @@
       "s2:3d12af3dc39e78df3dfae3e01354e042fe9c2329",
       "s2:7c7edf368270d50048f1fc86f13d2d433b9c0941",
       "s2:cbbe86ca348de5fd3d800471dd2e2fc19bc10c09",
-      "openreview:Iy4cAXotrf",
       "acl:2025.naacl-long.32",
       "s2:3a8c583ce5587d48a7d8808678f2304ecf09d542",
       "s2:48fbc4adc71e9c92922589a7fd31b4f255739031",
@@ -14075,8 +14059,8 @@
       "arxiv:2610.33674",
       "arxiv:2610.13120",
       "acl:2025.naacl-srw.24",
-      "openreview:6oO7WDHjgS",
       "arxiv:2510.20692",
+      "openreview:6oO7WDHjgS",
       "acl:2025.naacl-long.172",
       "acl:2025.naacl-long.526",
       "s2:6d393a48d8a12e45c3b54bed353260d764a229fb",
@@ -14117,7 +14101,6 @@
       "s2:b038a5c5dbb7a1c845978c53bd5b4018d1cf3600",
       "s2:b85126987784957b36583e875e0b178031aeac09",
       "s2:f8da5f1ea988086fb69426bf88c13b172654a221",
-      "openreview:cOlHP5E3qF",
       "arxiv:2610.21561",
       "acl:2025.naacl-long.249",
       "acl:2025.naacl-short.61",
@@ -14278,9 +14261,8 @@
       "arxiv:2608.13448",
       "arxiv:2607.27687",
       "arxiv:2607.25581",
-      "openreview:zkowq4WVaB",
-      "openreview:2Sn0ty7zoI",
       "arxiv:2609.34206",
+      "openreview:zkowq4WVaB",
       "acl:2025.naacl-long.12",
       "arxiv:2612.28382v1",
       "arxiv:2611.17126",
@@ -14577,19 +14559,19 @@
       "Object Detection",
       "Self-Supervised",
       "Context (archaeology)",
-      "Computer science",
       "Pattern recognition (psychology)",
+      "Computer science",
       "Biomedical AI",
       "Embeddings",
-      "Phenotype",
       "Genetics",
-      "Missense mutation"
+      "Missense mutation",
+      "Phenotype"
     ],
     "momentum_score": 8.62,
     "conference_output": {
       "TPAMI": 53,
       "NatComms": 127,
-      "NeurIPS": 255,
+      "NeurIPS": 254,
       "TIP": 41,
       "TKDD": 4,
       "TNNLS": 36,
@@ -14597,13 +14579,13 @@
       "TKDE": 20,
       "ICML": 229,
       "WWW": 66,
-      "ICLR": 234,
+      "ICLR": 233,
       "IJCV": 5,
       "TASLP": 5,
       "ACL": 90,
       "CVPR": 210,
       "MLJ": 3,
-      "COLM": 28,
+      "COLM": 27,
       "PR": 3,
       "EMNLP": 87,
       "TOIS": 9,
@@ -14627,7 +14609,7 @@
       "AAAI": 5,
       "arXiv": 461
     },
-    "summary_profile": "Université de Montréal / MILA has 2315 tracked papers from 12251 tracked authors. Top topics: Object Detection, Self-Supervised, Context (archaeology)."
+    "summary_profile": "Université de Montréal / MILA has 2312 tracked papers from 12236 tracked authors. Top topics: Object Detection, Self-Supervised, Context (archaeology)."
   },
   {
     "university_id": "mit",
@@ -19567,12 +19549,6 @@
       "Gao-Lei Li",
       "Jian-Hua Li",
       "Hang Zhang",
-      "Peixian MA",
-      "Xialie Zhuang",
-      "Chengjin Xu",
-      "Xuhui Jiang",
-      "Ran Chen",
-      "Jian Guo",
       "Satvik Sharma",
       "Samrat Sahoo",
       "Huang Huang",
@@ -22152,7 +22128,6 @@
       "arxiv:2609.34427",
       "acl:2025.naacl-long.174",
       "s2:35a0c46acf55914eb3f4d073980c265992f8a35f",
-      "openreview:hgJQcuDwm1",
       "arxiv:2609.01938",
       "acl:2025.naacl-long.488",
       "arxiv:2610.21561",
@@ -22596,14 +22571,14 @@
     "topics": [
       "Fine-Tuning",
       "Text-to-Image",
-      "Subject (documents)",
       "Computer science",
       "Image (mathematics)",
+      "Subject (documents)",
       "Object Detection",
       "Self-Supervised",
       "Context (archaeology)",
       "Pattern recognition (psychology)",
-      "Holography"
+      "Computer graphics (images)"
     ],
     "momentum_score": 9.12,
     "conference_output": {
@@ -22611,7 +22586,7 @@
       "TPAMI": 10,
       "NatComms": 132,
       "TNNLS": 8,
-      "NeurIPS": 133,
+      "NeurIPS": 132,
       "ICLR": 84,
       "EMNLP": 41,
       "AAAI": 2,
@@ -22640,7 +22615,7 @@
       "arXiv": 500,
       "CHI": 1
     },
-    "summary_profile": "MIT has 1213 tracked papers from 6743 tracked authors. Top topics: Fine-Tuning, Text-to-Image, Subject (documents)."
+    "summary_profile": "MIT has 1212 tracked papers from 6737 tracked authors. Top topics: Fine-Tuning, Text-to-Image, Computer science."
   },
   {
     "university_id": "stanford_university",
@@ -24897,16 +24872,16 @@
       "arxiv:2612.41450"
     ],
     "topics": [
-      "Environmental science",
-      "Seasonality",
-      "Water cycle",
-      "Evapotranspiration",
       "Precipitation",
+      "Water cycle",
+      "Environmental science",
+      "Evapotranspiration",
+      "Seasonality",
       "Multimodal",
       "Robotics",
       "Materials science",
-      "Nanotechnology",
-      "Relaxation (psychology)"
+      "Relaxation (psychology)",
+      "Nanotechnology"
     ],
     "momentum_score": 8.41,
     "conference_output": {
@@ -24930,7 +24905,7 @@
       "arXiv": 44,
       "UAI": 1
     },
-    "summary_profile": "NUS has 157 tracked papers from 1029 tracked authors. Top topics: Environmental science, Seasonality, Water cycle."
+    "summary_profile": "NUS has 157 tracked papers from 1029 tracked authors. Top topics: Precipitation, Water cycle, Environmental science."
   },
   {
     "university_id": "carnegie_mellon_university",
@@ -25794,9 +25769,9 @@
     "topics": [
       "GNNs",
       "Evaluation",
+      "Computer science",
       "Theoretical computer science",
       "Convolutional neural network",
-      "Computer science",
       "Transformers",
       "Motion capture",
       "Computer vision",
@@ -25826,7 +25801,7 @@
       "arXiv": 60,
       "UAI": 1
     },
-    "summary_profile": "Carnegie Mellon University has 148 tracked papers from 703 tracked authors. Top topics: GNNs, Evaluation, Theoretical computer science."
+    "summary_profile": "Carnegie Mellon University has 148 tracked papers from 703 tracked authors. Top topics: GNNs, Evaluation, Computer science."
   },
   {
     "university_id": "peking_university",
@@ -26593,9 +26568,9 @@
     "topics": [
       "Interpretability",
       "Evaluation",
-      "Benchmark (surveying)",
-      "Computer science",
       "Light field",
+      "Computer science",
+      "Benchmark (surveying)",
       "Multimodal",
       "GNNs",
       "Discriminative model",
@@ -26621,7 +26596,7 @@
       "IJCAI": 1,
       "arXiv": 33
     },
-    "summary_profile": "Peking University has 140 tracked papers from 614 tracked authors. Top topics: Interpretability, Evaluation, Benchmark (surveying)."
+    "summary_profile": "Peking University has 140 tracked papers from 614 tracked authors. Top topics: Interpretability, Evaluation, Light field."
   },
   {
     "university_id": "university_of_oxford",
@@ -27488,14 +27463,14 @@
     "topics": [
       "Transformers",
       "Model Compression",
-      "Nanopore",
-      "Deep sequencing",
       "Deep learning",
+      "Deep sequencing",
+      "Nanopore",
       "Continual Learning",
       "Evaluation",
       "Event (particle physics)",
-      "Bounding overwatch",
-      "Computer science"
+      "Computer science",
+      "Bounding overwatch"
     ],
     "momentum_score": 6.88,
     "conference_output": {
@@ -27514,7 +27489,7 @@
       "KDD": 1,
       "ICLR": 1
     },
-    "summary_profile": "University of Oxford has 112 tracked papers from 742 tracked authors. Top topics: Transformers, Model Compression, Nanopore."
+    "summary_profile": "University of Oxford has 112 tracked papers from 742 tracked authors. Top topics: Transformers, Model Compression, Deep learning."
   },
   {
     "university_id": "tsinghua_university",
@@ -27773,14 +27748,14 @@
     "topics": [
       "GNNs",
       "Evaluation",
-      "Benchmark (surveying)",
-      "Computer science",
       "Data mining",
+      "Computer science",
+      "Benchmark (surveying)",
       "AI Agents",
       "IR",
       "LLMs",
-      "NLP",
-      "Large Language Models"
+      "Large Language Models",
+      "NLP"
     ],
     "momentum_score": 8.14,
     "conference_output": {
@@ -27802,7 +27777,7 @@
       "Findings": 2,
       "arXiv": 3
     },
-    "summary_profile": "Tsinghua University has 59 tracked papers from 187 tracked authors. Top topics: GNNs, Evaluation, Benchmark (surveying)."
+    "summary_profile": "Tsinghua University has 59 tracked papers from 187 tracked authors. Top topics: GNNs, Evaluation, Data mining."
   },
   {
     "university_id": "uc_berkeley",
@@ -28160,14 +28135,14 @@
     ],
     "topics": [
       "Model Compression",
-      "knowledge distillation",
-      "graph neural networks",
       "Model Compression & Efficiency",
       "machine learning force fields",
+      "graph neural networks",
+      "knowledge distillation",
       "Fine-Tuning",
       "Evaluation",
-      "Fine-Tuning & PEFT",
       "Benchmarking & Evaluation",
+      "Fine-Tuning & PEFT",
       "Diffusion"
     ],
     "momentum_score": 8.98,
@@ -28184,7 +28159,7 @@
       "EACL": 1,
       "arXiv": 38
     },
-    "summary_profile": "UC Berkeley has 59 tracked papers from 287 tracked authors. Top topics: Model Compression, knowledge distillation, graph neural networks."
+    "summary_profile": "UC Berkeley has 59 tracked papers from 287 tracked authors. Top topics: Model Compression, Model Compression & Efficiency, machine learning force fields."
   },
   {
     "university_id": "university_of_cambridge",
@@ -28578,10 +28553,10 @@
       "Computer science",
       "Executable",
       "Biomedical AI",
-      "Pandemic",
-      "Epidemiology",
       "Transmission (telecommunications)",
-      "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)"
+      "Pandemic",
+      "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+      "Epidemiology"
     ],
     "momentum_score": 8.48,
     "conference_output": {
@@ -28865,15 +28840,15 @@
     ],
     "topics": [
       "Transformers",
-      "Hyperspectral imaging",
-      "Computer science",
-      "Convolutional neural network",
       "Pattern recognition (psychology)",
+      "Computer science",
+      "Hyperspectral imaging",
+      "Convolutional neural network",
       "Structured Data",
       "Fairness & Ethics",
       "Group (periodic table)",
       "Machine learning",
-      "Pons"
+      "Locus coeruleus"
     ],
     "momentum_score": 9.12,
     "conference_output": {
@@ -28889,7 +28864,7 @@
       "IJCAI": 1,
       "arXiv": 18
     },
-    "summary_profile": "Harvard University has 34 tracked papers from 223 tracked authors. Top topics: Transformers, Hyperspectral imaging, Computer science."
+    "summary_profile": "Harvard University has 34 tracked papers from 223 tracked authors. Top topics: Transformers, Pattern recognition (psychology), Computer science."
   },
   {
     "university_id": "princeton_university",
@@ -29016,10 +28991,10 @@
       "Reasoning",
       "Prompting",
       "Dialogue",
-      "SLAM",
       "Visual Odometry",
-      "Structure from motion",
-      "Benchmarking & Evaluation"
+      "Benchmarking & Evaluation",
+      "SLAM",
+      "Structure from motion"
     ],
     "momentum_score": 6.67,
     "conference_output": {
@@ -29166,10 +29141,10 @@
     ],
     "topics": [
       "GNNs",
-      "Computer science",
       "Discriminative model",
-      "RGB color model",
       "Pattern recognition (psychology)",
+      "Computer science",
+      "RGB color model",
       "Multimodal",
       "Evaluation",
       "Self-Supervised",
@@ -29187,7 +29162,7 @@
       "CVPR": 1,
       "arXiv": 4
     },
-    "summary_profile": "UCLA has 22 tracked papers from 101 tracked authors. Top topics: GNNs, Computer science, Discriminative model."
+    "summary_profile": "UCLA has 22 tracked papers from 101 tracked authors. Top topics: GNNs, Discriminative model, Pattern recognition (psychology)."
   },
   {
     "university_id": "new_york_university",
@@ -29329,13 +29304,13 @@
     "topics": [
       "3D Vision",
       "Computer science",
+      "Computer vision",
       "Convolutional neural network",
       "Iterative reconstruction",
-      "Computer vision",
       "Info Extraction",
       "Transformers",
-      "Algorithm",
       "Monocular",
+      "Algorithm",
       "AI Safety"
     ],
     "momentum_score": 8.89,
@@ -29352,7 +29327,7 @@
       "EMNLP": 1,
       "arXiv": 1
     },
-    "summary_profile": "New York University has 18 tracked papers from 111 tracked authors. Top topics: 3D Vision, Computer science, Convolutional neural network."
+    "summary_profile": "New York University has 18 tracked papers from 111 tracked authors. Top topics: 3D Vision, Computer science, Computer vision."
   },
   {
     "university_id": "university_of_toronto",
@@ -29491,11 +29466,11 @@
       "arxiv:2611.00681"
     ],
     "topics": [
-      "Embedding",
       "Racket",
-      "Computer science",
-      "Tennis ball",
       "Motion (physics)",
+      "Tennis ball",
+      "Embedding",
+      "Computer science",
       "Object Detection",
       "Fairness & Ethics",
       "Evaluation",
@@ -29513,7 +29488,7 @@
       "CVPR": 2,
       "arXiv": 8
     },
-    "summary_profile": "University of Toronto has 17 tracked papers from 111 tracked authors. Top topics: Embedding, Racket, Computer science."
+    "summary_profile": "University of Toronto has 17 tracked papers from 111 tracked authors. Top topics: Racket, Motion (physics), Tennis ball."
   },
   {
     "university_id": "uc_san_diego",
@@ -29606,13 +29581,13 @@
       "Prompting",
       "Object Detection",
       "Evaluation",
-      "Computer science",
       "Image (mathematics)",
+      "Computer science",
       "Discriminative model",
       "Pattern recognition (psychology)",
       "Generalization",
       "Self-Supervised",
-      "Cluster analysis"
+      "Block (permutation group theory)"
     ],
     "momentum_score": 4.38,
     "conference_output": {
@@ -29702,14 +29677,14 @@
     ],
     "topics": [
       "Diffusion",
-      "Artificial intelligence",
-      "Computer science",
       "Pattern recognition (psychology)",
+      "Computer science",
       "Computer vision",
+      "Artificial intelligence",
       "Info Extraction",
       "Evaluation",
-      "Question answering",
       "Information retrieval",
+      "Question answering",
       "AI Safety"
     ],
     "momentum_score": 9.09,
@@ -29723,7 +29698,7 @@
       "EMNLP": 1,
       "arXiv": 1
     },
-    "summary_profile": "CUHK has 11 tracked papers from 54 tracked authors. Top topics: Diffusion, Artificial intelligence, Computer science."
+    "summary_profile": "CUHK has 11 tracked papers from 54 tracked authors. Top topics: Diffusion, Pattern recognition (psychology), Computer science."
   },
   {
     "university_id": "cornell_university",
@@ -29810,12 +29785,12 @@
       "AI Safety",
       "Adversarial",
       "Computer science",
-      "Ploidy",
       "Biology",
+      "Ploidy",
       "Robotics",
+      "Real-time computing",
       "Architecture",
       "Artificial intelligence",
-      "Real-time computing",
       "LLMs"
     ],
     "momentum_score": 9.0,
@@ -29887,8 +29862,8 @@
     "topics": [
       "Fine-Tuning",
       "Biomedical AI",
-      "TNM staging system",
       "Term (time)",
+      "TNM staging system",
       "Stage (stratigraphy)",
       "LLMs",
       "Hallucination",
@@ -29901,7 +29876,7 @@
       "NatComms": 1,
       "arXiv": 6
     },
-    "summary_profile": "Columbia University has 7 tracked papers from 39 tracked authors. Top topics: Fine-Tuning, Biomedical AI, TNM staging system."
+    "summary_profile": "Columbia University has 7 tracked papers from 39 tracked authors. Top topics: Fine-Tuning, Biomedical AI, Term (time)."
   },
   {
     "university_id": "university_of_illinois",
@@ -30031,15 +30006,15 @@
       "arxiv:2509.16894"
     ],
     "topics": [
-      "Trajectory",
       "Computer science",
       "Intersection (aeronautics)",
-      "Traffic congestion",
+      "Trajectory",
       "Real-time computing",
-      "Vulnerability (computing)",
+      "Traffic congestion",
       "Preparedness",
       "Public health",
       "Extreme weather",
+      "Vulnerability (computing)",
       "Psychological intervention"
     ],
     "momentum_score": 8.33,
@@ -30047,7 +30022,7 @@
       "NatComms": 2,
       "arXiv": 4
     },
-    "summary_profile": "University of Michigan has 6 tracked papers from 35 tracked authors. Top topics: Trajectory, Computer science, Intersection (aeronautics)."
+    "summary_profile": "University of Michigan has 6 tracked papers from 35 tracked authors. Top topics: Computer science, Intersection (aeronautics), Trajectory."
   },
   {
     "university_id": "university_of_southern_california",
@@ -30108,10 +30083,10 @@
     ],
     "topics": [
       "GNNs",
-      "Sampling (signal processing)",
-      "Computer science",
       "Pattern recognition (psychology)",
       "Hypergraph",
+      "Computer science",
+      "Sampling (signal processing)",
       "Multimodal",
       "Evaluation",
       "Algorithm",
@@ -30125,7 +30100,7 @@
       "Findings": 1,
       "arXiv": 2
     },
-    "summary_profile": "University of Southern California has 6 tracked papers from 43 tracked authors. Top topics: GNNs, Sampling (signal processing), Computer science."
+    "summary_profile": "University of Southern California has 6 tracked papers from 43 tracked authors. Top topics: GNNs, Pattern recognition (psychology), Hypergraph."
   },
   {
     "university_id": "yale_university",
@@ -30157,11 +30132,11 @@
       "arxiv:2608.01810"
     ],
     "topics": [
+      "Pattern recognition (psychology)",
+      "Linear discriminant analysis",
       "Projection (relational algebra)",
       "Fisher kernel",
       "Kernel Fisher discriminant analysis",
-      "Pattern recognition (psychology)",
-      "Linear discriminant analysis",
       "Self-Supervised",
       "Fairness & Ethics",
       "Computer Vision",
@@ -30173,7 +30148,7 @@
       "TPAMI": 1,
       "arXiv": 2
     },
-    "summary_profile": "Yale University has 3 tracked papers from 18 tracked authors. Top topics: Projection (relational algebra), Fisher kernel, Kernel Fisher discriminant analysis."
+    "summary_profile": "Yale University has 3 tracked papers from 18 tracked authors. Top topics: Pattern recognition (psychology), Linear discriminant analysis, Projection (relational algebra)."
   },
   {
     "university_id": "university_of_washington",
@@ -30294,8 +30269,8 @@
       "LLMs",
       "RAG",
       "Biomedical AI",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "momentum_score": 10.0,
     "conference_output": {

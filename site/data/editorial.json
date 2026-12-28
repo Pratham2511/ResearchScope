@@ -61,7 +61,7 @@
         "Reasoning",
         "Fine-Tuning",
         "QA",
-        "Artificial Intelligence"
+        "Machine Learning"
       ],
       "paper_score": 3.94,
       "read_first_score": 5.21,
@@ -137,9 +137,9 @@
     "momentum_score": 7.03,
     "paper_count": 7,
     "topics": [
-      "Iridium",
       "Seawater",
-      "Adsorption"
+      "Ion",
+      "Catalysis"
     ],
     "reason": "Rising researcher with momentum score 7.0/10."
   },
@@ -147,26 +147,26 @@
     "lab_id": "meta_ai__fair",
     "name": "Meta AI (FAIR)",
     "momentum_score": 10.0,
-    "paper_count": 3906,
+    "paper_count": 3905,
     "topics": [
-      "Single-mode optical fiber",
-      "Achromatic lens",
-      "Materials science"
+      "Optical fiber",
+      "Materials science",
+      "Optics"
     ]
   },
   "emerging_trend": {
     "topic_id": "evaluation",
     "name": "Evaluation",
     "trend_score": 10.0,
-    "paper_count": 7900,
+    "paper_count": 7872,
     "gap_summary": "No explicit gaps extracted yet for Evaluation."
   },
   "research_gap": {
-    "gap_id": "498a7008-7ac8-4914-82ae-139b5b9cade0",
+    "gap_id": "f039630c-bec6-43e6-a144-73a45784fd28",
     "topic": "LLMs",
     "title": "Limitations in handling extensive item repositories",
     "description": "limitations in handling extensive item repositories and sequential collaborative signals.",
-    "frequency": 1988,
+    "frequency": 1980,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "gap_type": "explicit"
   }
