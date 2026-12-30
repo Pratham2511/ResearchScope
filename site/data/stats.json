@@ -1,8 +1,8 @@
 {
-  "total_papers": 34922,
-  "total_authors": 126899,
+  "total_papers": 34964,
+  "total_authors": 127000,
   "total_topics": 5666,
-  "total_gaps": 121,
+  "total_gaps": 127,
   "total_labs": 18,
   "total_universities": 28,
   "papers_by_venue": {
@@ -13,11 +13,11 @@
     "TOIS": 60,
     "TNNLS": 297,
     "TOG": 95,
-    "NeurIPS": 3731,
+    "NeurIPS": 3755,
     "NMI": 80,
-    "ICLR": 2860,
+    "ICLR": 2894,
     "EMNLP": 1203,
-    "ICML": 3728,
+    "ICML": 3742,
     "TKDE": 175,
     "TKDD": 23,
     "MLJ": 25,
@@ -29,7 +29,7 @@
     "NN": 10,
     "WWW": 805,
     "TASLP": 50,
-    "COLM": 221,
+    "COLM": 233,
     "PR": 18,
     "AAAI": 21,
     "ICCV": 945,
@@ -48,51 +48,51 @@
     "WSDM": 6,
     "VLDBJ": 1,
     "CSUR": 2,
-    "arXiv": 9922,
+    "arXiv": 9880,
     "CHI": 7
   },
   "papers_by_source": {
     "openalex": 5000,
     "miniconf": 3157,
-    "openreview": 3665,
+    "openreview": 3749,
     "acl_anthology": 3740,
     "pmlr": 3867,
     "cvf": 3643,
     "semantic_scholar": 1928,
-    "arxiv": 9922
+    "arxiv": 9880
   },
   "difficulty_distribution": {
-    "L2": 13667,
-    "L4": 4196,
-    "L1": 8385,
-    "L3": 8674
+    "L2": 13672,
+    "L4": 4194,
+    "L1": 8416,
+    "L3": 8682
   },
   "paper_type_distribution": {
-    "systems": 8538,
-    "methods": 14679,
-    "theory": 3854,
-    "dataset": 3493,
-    "benchmark": 4019,
-    "empirical": 47,
-    "survey": 97,
-    "negative_result": 99,
+    "systems": 8520,
+    "methods": 14717,
+    "theory": 3850,
+    "dataset": 3495,
+    "benchmark": 4038,
+    "empirical": 49,
+    "survey": 98,
+    "negative_result": 100,
     "position": 84,
     "tutorial": 3,
-    "replication": 9
+    "replication": 10
   },
   "papers_by_year": {
     "2020": 85,
     "2021": 290,
     "2022": 1160,
-    "2023": 1936,
-    "2024": 2848,
-    "2025": 7544,
-    "2026": 21059
+    "2023": 1942,
+    "2024": 2886,
+    "2025": 7578,
+    "2026": 21023
   },
   "gaps_by_type": {
     "starter": 34,
     "pattern": 10,
-    "explicit": 77
+    "explicit": 83
   },
-  "generated_at": "2026-12-29T14:28:48.461651+00:00"
+  "generated_at": "2026-12-30T09:06:52.877622+00:00"
 }
