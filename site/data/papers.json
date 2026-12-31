@@ -117,8 +117,8 @@
       "Reasoning",
       "Fine-Tuning",
       "QA",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -244,50 +244,6 @@
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
     "url": "https://arxiv.org/abs/2611.22132",
     "difficulty": "intermediate"
-  },
-  {
-    "id": "arxiv:2607.02850",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Labeled-Data-Free Meta-Learning: Efficient Task Generation Using Pre-trained Models and Unlabeled Data",
-    "abstract": "Meta-learning without labeled data is crucial for real-world applications, where obtaining labeled datasets can be expensive or restricted due to privacy concerns. Data-Free Meta-Learning (DFML) addresses this challenge by leveraging pre-trained models without access to training data. However, existing DFML methods rely on model inversion to generate training data, a process that is generally difficult and computationally expensive due to the need to generate high-dimensional data matching the original distribution. To address this limitation, we propose a novel meta-learning setting that avoids model inversion by jointly leveraging pre-trained models and unlabeled data. Our method generates meta-training tasks by assigning soft labels from pre-trained models to unlabeled data. Since the quality of these tasks can vary, we introduce a task-weighting mechanism based on task confidence and class distribution balance to ensure effective meta-learning. Extensive experiments demonstrate that our approach substantially reduces computational cost and improves generalization, achieving up to 104-fold speedup and 8.4 percent to 36.4 percent improvements in few-shot classification accuracy compared to state-of-the-art DFML methods.",
-    "authors": [
-      "Lei Sun",
-      "Yusuke Tanaka",
-      "Tomoharu Iwata"
-    ],
-    "year": 2026,
-    "published_date": "2026-07-03",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2607.02850",
-    "pdf_url": "https://arxiv.org/pdf/2607.02850",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Prompting",
-      "Machine Learning"
-    ],
-    "paper_type": "methods",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Prompting) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.87,
-    "read_first_score": 6.13,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.94,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Meta-learning without labeled data is crucial for real-world applications, where obtaining labeled datasets can be expensive or restricted due to privacy concerns. Data-Free Meta-Learning (DFML) addresses this challenge by leveraging pre-trained models without access to training data.",
-    "key_contribution": "To address this limitation, we propose a novel meta-learning setting that avoids model inversion by jointly leveraging pre-trained models and unlabeled data.",
-    "why_it_matters": "Labeled-Data-Free Meta-Learning: Efficient Task Generation Using Pre-trained Models and Unlabeled Data represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Prompting.",
-    "one_line_takeaway": "To address this limitation, we propose a novel meta-learning setting that avoids model inversion by jointly leveraging…",
-    "biggest_caveat": "limitation, we propose a novel meta-learning setting that avoids model inversion by jointly leveraging pre-trained models and unlabeled data.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Prompting.",
-    "url": "https://arxiv.org/abs/2607.02850",
-    "difficulty": "beginner"
   },
   {
     "id": "arxiv:2611.14900",
@@ -448,8 +404,8 @@
       "Info Extraction",
       "Transformers",
       "Model Compression",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -544,8 +500,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -1868,9 +1824,9 @@
     "tags": [
       "AI Safety",
       "Evaluation",
-      "Artificial Intelligence",
       "Machine Learning",
-      "Databases"
+      "Databases",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -1919,10 +1875,10 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Artificial Intelligence",
       "Machine Learning",
-      "Software Engineering",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -2022,8 +1978,8 @@
       "Prompting",
       "Biomedical AI",
       "Interpretability",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -2070,8 +2026,8 @@
     "tags": [
       "LLMs",
       "AI Agents",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -2392,9 +2348,9 @@
     "tags": [
       "AI Safety",
       "RL",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Cryptography & Security",
-      "Machine Learning"
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -2792,8 +2748,8 @@
       "LLMs",
       "Fine-Tuning",
       "Federated Learning",
-      "Cryptography & Security",
-      "NLP"
+      "NLP",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -3094,8 +3050,8 @@
       "AI Agents",
       "Multimodal",
       "Adversarial",
-      "Multi-Agent Systems",
-      "Machine Learning"
+      "Machine Learning",
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -3235,9 +3191,9 @@
     "topics": [],
     "tags": [
       "VLMs",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Computer Vision",
-      "Machine Learning"
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -3472,9 +3428,9 @@
     "tags": [
       "LLMs",
       "Evaluation",
-      "Artificial Intelligence",
       "Information Retrieval",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -3770,8 +3726,8 @@
       "Reasoning",
       "Multimodal",
       "Interpretability",
-      "Artificial Intelligence",
-      "Human-Computer Interaction"
+      "Human-Computer Interaction",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -4347,8 +4303,8 @@
       "AI Agents",
       "Multimodal",
       "Evaluation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -4490,8 +4446,8 @@
       "RLHF",
       "Adversarial",
       "Interpretability",
-      "Multi-Agent Systems",
-      "Machine Learning"
+      "Machine Learning",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -4909,51 +4865,6 @@
     "difficulty": "advanced"
   },
   {
-    "id": "arxiv:2510.15686",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Few-Shot Demonstration-Driven Task Coordination and Trajectory Execution for Multi-Robot Systems",
-    "abstract": "Learning coordinated behaviors for multi-robot systems from only a few demonstrations is difficult because temporal task dependencies and spatial trajectory generation are tightly coupled, which increases the hypothesis space and often yields unstable generalization in data-scarce regimes. We present DDACE, a structured few-shot learning framework that introduces a structural inductive bias by explicitly decoupling temporal coordination from spatial trajectory synthesis. Demonstrations are first processed via spectral clustering to extract coordination structure and form interaction graphs. A Temporal Graph Network predicts action dependencies and sequences, while Gaussian Process models generate progress-parameterized geometric trajectories that adapt to new start/goal configurations. This factorized design reduces hypothesis coupling and improves data efficiency for few-shot multi-robot coordination. Extensive simulation studies and real-robot experiments show that DDACE produces stable coordinated executions from a small number of demonstrations and improves trajectory consistency compared to end-to-end imitation baselines under limited data. Additional materials are available at https://sites.google.com/view/ddace.",
-    "authors": [
-      "Taehyeon Kim",
-      "Vishnunandan L. N. Venkatesh",
-      "Byung-Cheol Min"
-    ],
-    "year": 2026,
-    "published_date": "2026-07-03",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2510.15686",
-    "pdf_url": "https://arxiv.org/pdf/2510.15686",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Prompting",
-      "Robotics",
-      "Fairness & Ethics"
-    ],
-    "paper_type": "systems",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Prompting) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.5,
-    "read_first_score": 4.86,
-    "content_potential_score": 1.0,
-    "interestingness_score": 2.25,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Learning coordinated behaviors for multi-robot systems from only a few demonstrations is difficult because temporal task dependencies and spatial trajectory generation are tightly coupled, which increases the hypothesis space and often yields unstable generalization in data-scarce regimes. We present DDACE, a structured few-shot learning framework that introduces a structural inductive bias by explicitly decoupling temporal coordination from spatial trajectory synthesis.",
-    "key_contribution": "We present DDACE, a structured few-shot learning framework that introduces a structural inductive bias by explicitly decoupling temporal coordination from spatial trajectory synthesis.",
-    "why_it_matters": "Few-Shot Demonstration-Driven Task Coordination and Trajectory Execution for Multi-Robot Systems represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Prompting.",
-    "one_line_takeaway": "We present DDACE, a structured few-shot learning framework that introduces a structural inductive bias by explicitly…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Prompting.",
-    "url": "https://arxiv.org/abs/2510.15686",
-    "difficulty": "beginner"
-  },
-  {
     "id": "arxiv:2609.33176",
     "source": "arxiv",
     "source_type": "preprint",
@@ -5071,9 +4982,9 @@
     "tags": [
       "LLMs",
       "AI Safety",
-      "Artificial Intelligence",
       "Machine Learning",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -6010,8 +5921,8 @@
     "tags": [
       "Fine-Tuning",
       "Artificial Intelligence",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -6201,8 +6112,8 @@
       "LLMs",
       "RL",
       "Interpretability",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -6967,8 +6878,8 @@
       "LLMs",
       "RAG",
       "Evaluation",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -7300,8 +7211,8 @@
       "Fine-Tuning",
       "Video AI",
       "Robotics",
-      "Computer Graphics",
-      "Computer Vision"
+      "Computer Vision",
+      "Computer Graphics"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -7578,8 +7489,8 @@
       "LLMs",
       "Fine-Tuning",
       "AI Agents",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -7628,8 +7539,8 @@
       "LLMs",
       "Prompting",
       "Multimodal",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -8326,8 +8237,8 @@
       "Long Context",
       "Transformers",
       "RL",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -8469,8 +8380,8 @@
       "LLMs",
       "Reasoning",
       "Dialogue",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -8573,8 +8484,8 @@
     "tags": [
       "Model Compression",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -9682,8 +9593,8 @@
       "Info Extraction",
       "RL",
       "Robotics",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -9801,6 +9712,54 @@
     "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in Transformers.",
     "url": "https://arxiv.org/abs/2609.05403",
     "difficulty": "advanced"
+  },
+  {
+    "id": "arxiv:2608.12984",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Reconcile Once, Write Anytime: A Trust-Tiered Librarian and a Multi-Agent Writer for Drift-Free, Point-in-Time Research",
+    "abstract": "Long-form research reports generated by large language models drift, contradict themselves, and lose provenance: the same metric appears with different values, and rumor is quoted as confidently as an audited filing. We present a two-tier agentic system that separates a maintained, point-in-time knowledge library from report writing. A deterministic \"librarian\" ingests timestamped sources into a trust-tiered ontology, layering evidence cards, an authoritative metric ledger, and a claim graph into an always-current source of truth, not per-query RAG over raw chunks. A portable multi-agent \"writer\" runtime then composes a contradiction-free, evidence-grounded report at any knowledge cutoff T, reading only evidence with as_of <= T (no look-ahead); red-team verdicts flow back into the librarian. We evaluate on a self-collected, public corpus of 6,130 sources yielding 555,926 evidence cards (SEC EDGAR filings across 295 issuers and 11 sectors, U.S. Bureau of Labor Statistics releases, and Wikipedia). From the one library we compose four point-in-time reports on distinct theses and run eight reproducible experiments, whose headline metrics come from a deterministic quality-control gate, itself validated by defect-injection meta-evaluation at recall 1.0 and precision 1.0. A shared metric ledger removes 6,845 cross-section contradictions to zero. Tier-first selection is correct on 22/22 gold cases where a popularity-first baseline scores only 9/22; trust tiering leaks zero media-sourced numbers, and no government statistic displaces a company's own filing. A red-team refutation propagates back and self-corrects a later run with zero manual edits. Replay exhibits zero look-ahead violations across seven cutoffs while the library grows from 235,373 to 555,312 cards. Difficulty-tiered model routing exceeds the all-Opus quality ceiling while running 3.7x faster than serial.",
+    "authors": [
+      "Xing Zhang",
+      "Yanwei Cui",
+      "Guanghui Wang",
+      "Peiyang He"
+    ],
+    "year": 2026,
+    "published_date": "2026-08-13",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2608.12984",
+    "pdf_url": "https://arxiv.org/pdf/2608.12984",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "LLMs",
+      "AI Agents",
+      "RAG",
+      "Knowledge Graphs",
+      "Multi-Agent Systems"
+    ],
+    "paper_type": "dataset",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.3,
+    "read_first_score": 5.23,
+    "content_potential_score": 1.5,
+    "interestingness_score": 2.4,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Long-form research reports generated by large language models drift, contradict themselves, and lose provenance: the same metric appears with different values, and rumor is quoted as confidently as an audited filing. We present a two-tier agentic system that separates a maintained, point-in-time knowledge library from report writing.",
+    "key_contribution": "We present a two-tier agentic system that separates a maintained, point-in-time knowledge library from report writing.",
+    "why_it_matters": "Reconcile Once, Write Anytime: A Trust-Tiered Librarian and a Multi-Agent Writer for Drift-Free, Point-in-Time Research represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about LLMs.",
+    "one_line_takeaway": "We present a two-tier agentic system that separates a maintained, point-in-time knowledge library from report writing.",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
+    "url": "https://arxiv.org/abs/2608.12984",
+    "difficulty": "intermediate"
   },
   {
     "id": "arxiv:2609.28504",
@@ -10516,9 +10475,9 @@
     "tags": [
       "LLMs",
       "Fine-Tuning",
-      "Artificial Intelligence",
       "Machine Learning",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -10888,8 +10847,8 @@
       "Hallucination",
       "Dialogue",
       "Biomedical AI",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -11044,54 +11003,6 @@
     "biggest_caveat": "cannot support.",
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in 3D Vision.",
     "url": "https://arxiv.org/abs/2609.15895",
-    "difficulty": "intermediate"
-  },
-  {
-    "id": "arxiv:2608.12984",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Reconcile Once, Write Anytime: A Trust-Tiered Librarian and a Multi-Agent Writer for Drift-Free, Point-in-Time Research",
-    "abstract": "Long-form research reports generated by large language models drift, contradict themselves, and lose provenance: the same metric appears with different values, and rumor is quoted as confidently as an audited filing. We present a two-tier agentic system that separates a maintained, point-in-time knowledge library from report writing. A deterministic \"librarian\" ingests timestamped sources into a trust-tiered ontology, layering evidence cards, an authoritative metric ledger, and a claim graph into an always-current source of truth, not per-query RAG over raw chunks. A portable multi-agent \"writer\" runtime then composes a contradiction-free, evidence-grounded report at any knowledge cutoff T, reading only evidence with as_of <= T (no look-ahead); red-team verdicts flow back into the librarian. We evaluate on a self-collected, public corpus of 6,130 sources yielding 555,926 evidence cards (SEC EDGAR filings across 295 issuers and 11 sectors, U.S. Bureau of Labor Statistics releases, and Wikipedia). From the one library we compose four point-in-time reports on distinct theses and run eight reproducible experiments, whose headline metrics come from a deterministic quality-control gate, itself validated by defect-injection meta-evaluation at recall 1.0 and precision 1.0. A shared metric ledger removes 6,845 cross-section contradictions to zero. Tier-first selection is correct on 22/22 gold cases where a popularity-first baseline scores only 9/22; trust tiering leaks zero media-sourced numbers, and no government statistic displaces a company's own filing. A red-team refutation propagates back and self-corrects a later run with zero manual edits. Replay exhibits zero look-ahead violations across seven cutoffs while the library grows from 235,373 to 555,312 cards. Difficulty-tiered model routing exceeds the all-Opus quality ceiling while running 3.7x faster than serial.",
-    "authors": [
-      "Xing Zhang",
-      "Yanwei Cui",
-      "Guanghui Wang",
-      "Peiyang He"
-    ],
-    "year": 2026,
-    "published_date": "2026-08-13",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2608.12984",
-    "pdf_url": "https://arxiv.org/pdf/2608.12984",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "LLMs",
-      "AI Agents",
-      "RAG",
-      "Knowledge Graphs",
-      "Multi-Agent Systems"
-    ],
-    "paper_type": "dataset",
-    "difficulty_level": "L2",
-    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.3,
-    "read_first_score": 5.23,
-    "content_potential_score": 1.5,
-    "interestingness_score": 2.4,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Long-form research reports generated by large language models drift, contradict themselves, and lose provenance: the same metric appears with different values, and rumor is quoted as confidently as an audited filing. We present a two-tier agentic system that separates a maintained, point-in-time knowledge library from report writing.",
-    "key_contribution": "We present a two-tier agentic system that separates a maintained, point-in-time knowledge library from report writing.",
-    "why_it_matters": "Reconcile Once, Write Anytime: A Trust-Tiered Librarian and a Multi-Agent Writer for Drift-Free, Point-in-Time Research represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about LLMs.",
-    "one_line_takeaway": "We present a two-tier agentic system that separates a maintained, point-in-time knowledge library from report writing.",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
-    "url": "https://arxiv.org/abs/2608.12984",
     "difficulty": "intermediate"
   },
   {
@@ -11278,8 +11189,8 @@
       "LLMs",
       "RAG",
       "Embeddings",
-      "Artificial Intelligence",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -11595,9 +11506,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -11642,8 +11553,8 @@
       "LLMs",
       "Fine-Tuning",
       "Evaluation",
-      "Artificial Intelligence",
-      "Databases"
+      "Databases",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -12091,8 +12002,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Machine Learning",
       "Artificial Intelligence",
+      "Machine Learning",
       "NLP"
     ],
     "paper_type": "systems",
@@ -12185,8 +12096,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Distributed Computing",
-      "Cryptography & Security"
+      "Cryptography & Security",
+      "Distributed Computing"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -12201,10 +12112,10 @@
     "summary": "DRAM continues to limit the performance, energy efficiency, and robustness of modern systems. Many prior works propose DRAM techniques that support in-DRAM computation, improve memory access latency and parallelism, and enhance DRAM maintenance and reliability.",
     "key_contribution": "Many prior works propose DRAM techniques that support in-DRAM computation, improve memory access latency and parallelism, and enhance DRAM maintenance and reliability.",
     "why_it_matters": "Terracotta: Enabling the Adoption of New DRAM Techniques via a Flexible DRAM Interface and Memory Controller represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Distributed Computing.",
+    "content_hook": "A new paper that could change how we think about Cryptography & Security.",
     "one_line_takeaway": "Many prior works propose DRAM techniques that support in-DRAM computation, improve memory access latency and…",
     "biggest_caveat": "However, adopting each new technique requires repeated modifications to the rigid DRAM interface and memory controller, hindering its deployment.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Distributed Computing.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Cryptography & Security.",
     "url": "https://arxiv.org/abs/2610.06475",
     "difficulty": "intermediate"
   },
@@ -12532,8 +12443,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Distributed Computing",
-      "Software Engineering"
+      "Software Engineering",
+      "Distributed Computing"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -12548,10 +12459,10 @@
     "summary": "Quantum processors are offered as shared cloud services, so compilation, scheduling, queueing and device topology affect the results and the response time that users obtain. Resource-management frameworks such as iQuantum and QFaaS describe a processor only by abstract attributes, and high-performance simulators do not model a device, a queue or a service.",
     "key_contribution": "In this paper, we propose QPUTwin, which provides calibration-faithful digital twins of seven commercial quantum processing units (QPUs) through a fault-tolerant and horizontally scalable service for the Open Quantum Assembly Language (OpenQASM).",
     "why_it_matters": "QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Distributed Computing.",
+    "content_hook": "A new paper that could change how we think about Software Engineering.",
     "one_line_takeaway": "In this paper, we propose QPUTwin, which provides calibration-faithful digital twins of seven commercial quantum…",
     "biggest_caveat": "butes, and high-performance simulators do not model a device, a queue or a service.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Distributed Computing.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Software Engineering.",
     "url": "https://arxiv.org/abs/2612.00700",
     "difficulty": "frontier"
   },
@@ -12862,8 +12773,8 @@
     "tags": [
       "Transformers",
       "Evaluation",
-      "Distributed Computing",
-      "Machine Learning"
+      "Machine Learning",
+      "Distributed Computing"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -13005,8 +12916,8 @@
       "Multimodal",
       "Adversarial",
       "Machine Learning",
-      "Multimedia",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Multimedia"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -13098,9 +13009,9 @@
     "tags": [
       "RL",
       "Evaluation",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Computer Vision",
-      "Machine Learning"
+      "Computer Vision"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L4",
@@ -13235,8 +13146,8 @@
       "Info Extraction",
       "Self-Supervised",
       "RL",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -13664,9 +13575,9 @@
     "tags": [
       "Info Extraction",
       "GNNs",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Cryptography & Security",
-      "Machine Learning"
+      "Cryptography & Security"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -13855,9 +13766,9 @@
     "tags": [
       "Biomedical AI",
       "Interpretability",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Computer Vision",
-      "Machine Learning"
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -13905,8 +13816,8 @@
       "LLMs",
       "Reasoning",
       "Document AI",
-      "Distributed Computing",
-      "Machine Learning"
+      "Machine Learning",
+      "Distributed Computing"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -14162,9 +14073,9 @@
     "tags": [
       "AI Agents",
       "RAG",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Software Engineering",
-      "Machine Learning"
+      "Software Engineering"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -15187,8 +15098,8 @@
       "AI Safety",
       "Self-Supervised",
       "Interpretability",
-      "Systems & Control",
-      "Machine Learning"
+      "Machine Learning",
+      "Systems & Control"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -15236,8 +15147,8 @@
       "LLMs",
       "Fine-Tuning",
       "Biomedical AI",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16434,8 +16345,8 @@
       "LLMs",
       "Info Extraction",
       "Structured Data",
-      "Artificial Intelligence",
-      "Human-Computer Interaction"
+      "Human-Computer Interaction",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16618,8 +16529,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -16709,8 +16620,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -17204,9 +17115,9 @@
     "tags": [
       "LLMs",
       "Fine-Tuning",
-      "Artificial Intelligence",
       "Machine Learning",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -17408,8 +17319,8 @@
       "Fine-Tuning",
       "AI Agents",
       "Info Extraction",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -17672,9 +17583,9 @@
     "tags": [
       "Code Generation",
       "Artificial Intelligence",
-      "Cryptography & Security",
+      "Software Engineering",
       "Programming Languages",
-      "Software Engineering"
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -17770,9 +17681,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -18845,8 +18756,8 @@
     "tags": [
       "RL",
       "Evaluation",
-      "Machine Learning",
-      "Cryptography & Security"
+      "Cryptography & Security",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -19436,8 +19347,8 @@
     "tags": [
       "VLMs",
       "Interpretability",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19480,8 +19391,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Artificial Intelligence",
       "Machine Learning",
+      "Artificial Intelligence",
       "Software Engineering"
     ],
     "paper_type": "systems",
@@ -19615,8 +19526,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Computer Graphics",
-      "Human-Computer Interaction"
+      "Human-Computer Interaction",
+      "Computer Graphics"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19631,10 +19542,10 @@
     "summary": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel natural, avatars need to respond to users without forcing them through a controller-based interface first. This paper describes a gesture-driven interaction layer built for a browser-based metaverse onboarding environment, where users explore a set of virtual rooms as an avatar and interact with embedded video, document, and quiz content using hand, arm, and head gestures instead of a keyboard or controller.",
     "key_contribution": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel natural, avatars need to respond to users without forcing them through a controller-based interface first.",
     "why_it_matters": "A Browser-Based Gesture-Driven Avatar Interaction Framework for Metaverse Onboarding Environments represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Computer Graphics.",
+    "content_hook": "A new paper that could change how we think about Human-Computer Interaction.",
     "one_line_takeaway": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Computer Graphics.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Human-Computer Interaction.",
     "url": "https://arxiv.org/abs/2608.11708",
     "difficulty": "intermediate"
   },
@@ -19753,8 +19664,8 @@
       "LLMs",
       "Reasoning",
       "AI Agents",
-      "Artificial Intelligence",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -20110,8 +20021,8 @@
     "topics": [],
     "tags": [
       "Artificial Intelligence",
-      "Game Theory",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Game Theory"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -20211,8 +20122,8 @@
     "tags": [
       "Long Context",
       "Transformers",
-      "Machine Learning",
-      "Cryptography & Security"
+      "Cryptography & Security",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -20581,8 +20492,8 @@
       "Reasoning",
       "Interpretability",
       "Evaluation",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -20635,8 +20546,8 @@
       "AI Safety",
       "Model Compression",
       "Robotics",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -20822,8 +20733,8 @@
       "VLMs",
       "Text-to-Image",
       "Self-Supervised",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L1",
@@ -21748,8 +21659,8 @@
     "tags": [
       "Info Extraction",
       "Robotics",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -21933,8 +21844,8 @@
     "tags": [
       "Evaluation",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Neural Networks"
+      "Neural Networks",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -22026,10 +21937,10 @@
     "topics": [],
     "tags": [
       "Self-Supervised",
-      "Artificial Intelligence",
-      "Computer Vision",
+      "Neural Networks",
       "Machine Learning",
-      "Neural Networks"
+      "Artificial Intelligence",
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -22742,8 +22653,8 @@
       "Transformers",
       "Robotics",
       "Interpretability",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -22978,8 +22889,8 @@
     "topics": [],
     "tags": [
       "Info Extraction",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -24183,8 +24094,8 @@
       "LLMs",
       "Info Extraction",
       "Evaluation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -24411,8 +24322,8 @@
     "tags": [
       "LLMs",
       "AI Agents",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -24505,8 +24416,8 @@
       "LLMs",
       "Reasoning",
       "AI Agents",
-      "Artificial Intelligence",
-      "Human-Computer Interaction"
+      "Human-Computer Interaction",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -24555,8 +24466,8 @@
       "AI Safety",
       "GNNs",
       "Self-Supervised",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -25069,10 +24980,10 @@
     "topics": [],
     "tags": [
       "Multimodal",
-      "Artificial Intelligence",
       "Machine Learning",
-      "Multimedia",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence",
+      "Multimedia"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -26037,8 +25948,8 @@
       "Multimodal",
       "Fairness & Ethics",
       "Evaluation",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -26493,52 +26404,6 @@
     "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in GNNs.",
     "url": "https://arxiv.org/abs/2607.18632",
     "difficulty": "advanced"
-  },
-  {
-    "id": "arxiv:2510.20692",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Neurosymbolic Characterization for Reliable Access Control Policy Analysis",
-    "abstract": "Access control policies are reliability-critical configuration artifacts in cloud systems, yet administrators frequently struggle to verify that a policy permits exactly what they intend. This verification gap cannot be remedied by using LLMs to synthesize policies: we find that reasoning and non-reasoning LLMs fluently explain policy behavior but cannot reason about policy semantics with reliability-grade precision, even when the specification is the LLM's own explanation. We formulate this impasse as the Verifiable Synthesis Paradox: the verification gap persists regardless of how the policy was authored. To remedy this, we introduce PolicySummarizer, a neurosymbolic tool that pairs finite-state automata with an LLM-based simplification to generate precise human-readable characterizations of requests allowed by a policy. PolicySummarizer uses model counting to guarantee the fidelity of the generated characterization by rejecting characterizations that fall below a user-configured threshold in favor of the formally derived one. On 546 AWS, 100 Microsoft Azure, and 100 Google Cloud Platform policies, PolicySummarizer achieves a mean similarity score of 0.93 and a 2.7x improvement over an SMT-based baseline. In a user study, PolicySummarizer raised policy-change-review accuracy from 39% to 93% on the hardest sub-task while reducing self-reported mental demand. We release PolicySummarizer as an open-source tool.",
-    "authors": [
-      "Adarsh Vatsa",
-      "Bethel Hall",
-      "William Eiers"
-    ],
-    "year": 2026,
-    "published_date": "2026-07-03",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2510.20692",
-    "pdf_url": "https://arxiv.org/pdf/2510.20692",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "LLMs",
-      "Reasoning",
-      "Artificial Intelligence",
-      "Software Engineering"
-    ],
-    "paper_type": "methods",
-    "difficulty_level": "L2",
-    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.12,
-    "read_first_score": 4.51,
-    "content_potential_score": 0.72,
-    "interestingness_score": 1.92,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Access control policies are reliability-critical configuration artifacts in cloud systems, yet administrators frequently struggle to verify that a policy permits exactly what they intend. This verification gap cannot be remedied by using LLMs to synthesize policies: we find that reasoning and non-reasoning LLMs fluently explain policy behavior but cannot reason about policy semantics with reliability-grade precision, even when the specification is the LLM's own explanation.",
-    "key_contribution": "To remedy this, we introduce PolicySummarizer, a neurosymbolic tool that pairs finite-state automata with an LLM-based simplification to generate precise human-readable characterizations of requests allowed by a policy.",
-    "why_it_matters": "Neurosymbolic Characterization for Reliable Access Control Policy Analysis represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about LLMs.",
-    "one_line_takeaway": "To remedy this, we introduce PolicySummarizer, a neurosymbolic tool that pairs finite-state automata with an LLM-based…",
-    "biggest_caveat": "but cannot reason about policy semantics with reliability-grade precision, even when the specification is the LLM's own explanation.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
-    "url": "https://arxiv.org/abs/2510.20692",
-    "difficulty": "intermediate"
   },
   {
     "id": "arxiv:2607.05297",
@@ -27794,8 +27659,8 @@
       "LLMs",
       "Info Extraction",
       "Evaluation",
-      "Artificial Intelligence",
-      "Neural Networks"
+      "Neural Networks",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -28039,8 +27904,8 @@
       "RLHF",
       "Fine-Tuning",
       "Robotics",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -28091,8 +27956,8 @@
       "LLMs",
       "Hallucination",
       "Evaluation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -28693,8 +28558,8 @@
       "LLMs",
       "AI Safety",
       "Evaluation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -28741,8 +28606,8 @@
       "Prompting",
       "Fine-Tuning",
       "Self-Supervised",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -28937,8 +28802,8 @@
       "AI Agents",
       "Biomedical AI",
       "Evaluation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -29224,8 +29089,8 @@
     "tags": [
       "LLMs",
       "Dialogue",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -30124,8 +29989,8 @@
       "LLMs",
       "Interpretability",
       "Evaluation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -30949,8 +30814,8 @@
       "AI Agents",
       "Robotics",
       "Evaluation",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -31045,8 +30910,8 @@
     "tags": [
       "LLMs",
       "AI Agents",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -31669,9 +31534,9 @@
     "tags": [
       "AI Agents",
       "Evaluation",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Multi-Agent Systems",
-      "Machine Learning"
+      "Multi-Agent Systems"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -32091,9 +31956,9 @@
     "tags": [
       "LLMs",
       "Model Compression",
-      "Artificial Intelligence",
       "Machine Learning",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -32223,8 +32088,8 @@
       "Info Extraction",
       "RL",
       "Evaluation",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -33092,8 +32957,8 @@
       "Prompting",
       "Fine-Tuning",
       "VLMs",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -33863,8 +33728,8 @@
       "LLMs",
       "RLHF",
       "AI Agents",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -34613,8 +34478,8 @@
       "LLMs",
       "Prompting",
       "Translation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -34699,8 +34564,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Distributed Computing",
-      "Cryptography & Security"
+      "Cryptography & Security",
+      "Distributed Computing"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -35164,8 +35029,8 @@
       "Fairness & Ethics",
       "Interpretability",
       "Evaluation",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -35301,8 +35166,8 @@
     "topics": [],
     "tags": [
       "Fairness & Ethics",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L4",
@@ -35614,9 +35479,9 @@
     "topics": [],
     "tags": [
       "Evaluation",
+      "Human-Computer Interaction",
       "Computer Graphics",
-      "Multimedia",
-      "Human-Computer Interaction"
+      "Multimedia"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -35801,8 +35666,8 @@
       "LLMs",
       "Dialogue",
       "Evaluation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -35894,9 +35759,9 @@
     "tags": [
       "Fine-Tuning",
       "Robotics",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Computer Vision",
-      "Machine Learning"
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -36209,8 +36074,8 @@
       "Hallucination",
       "Long Context",
       "Code Generation",
-      "Multi-Agent Systems",
-      "Software Engineering"
+      "Software Engineering",
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -36328,8 +36193,8 @@
       "AI Safety",
       "Info Extraction",
       "Evaluation",
-      "Cryptography & Security",
-      "Machine Learning"
+      "Machine Learning",
+      "Cryptography & Security"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -36585,8 +36450,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Machine Learning",
       "Artificial Intelligence",
+      "Machine Learning",
       "Programming Languages"
     ],
     "paper_type": "methods",
@@ -36911,8 +36776,8 @@
     "tags": [
       "Evaluation",
       "Artificial Intelligence",
-      "Cryptography & Security",
-      "Software Engineering"
+      "Software Engineering",
+      "Cryptography & Security"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -37007,8 +36872,8 @@
       "LLMs",
       "Reasoning",
       "Evaluation",
-      "Information Retrieval",
-      "NLP"
+      "NLP",
+      "Information Retrieval"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -37546,8 +37411,8 @@
     "tags": [
       "LLMs",
       "Interpretability",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -38768,8 +38633,8 @@
     "tags": [
       "Fine-Tuning",
       "Biomedical AI",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -38863,9 +38728,9 @@
     "tags": [
       "LLMs",
       "Dialogue",
-      "Artificial Intelligence",
+      "Human-Computer Interaction",
       "NLP",
-      "Human-Computer Interaction"
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -39050,8 +38915,8 @@
       "Fine-Tuning",
       "Self-Supervised",
       "Biomedical AI",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -39497,8 +39362,8 @@
       "Hallucination",
       "AI Safety",
       "VLMs",
-      "Computer Vision",
-      "Human-Computer Interaction"
+      "Human-Computer Interaction",
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -40092,8 +39957,8 @@
     "tags": [
       "Code Generation",
       "Evaluation",
-      "Artificial Intelligence",
       "Machine Learning",
+      "Artificial Intelligence",
       "Software Engineering"
     ],
     "paper_type": "benchmark",
@@ -40362,8 +40227,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Programming Languages",
-      "NLP"
+      "NLP",
+      "Programming Languages"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -40523,9 +40388,9 @@
     "tags": [
       "RL",
       "Evaluation",
+      "Machine Learning",
       "Artificial Intelligence",
-      "Multi-Agent Systems",
-      "Machine Learning"
+      "Multi-Agent Systems"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -41369,8 +41234,8 @@
       "Reasoning",
       "AI Agents",
       "Evaluation",
-      "Artificial Intelligence",
-      "NLP"
+      "NLP",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -42300,8 +42165,8 @@
     "topics": [],
     "tags": [
       "Model Compression",
-      "Distributed Computing",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Distributed Computing"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -42492,8 +42357,8 @@
       "MoE",
       "AI Safety",
       "Multimodal",
-      "Artificial Intelligence",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -42644,8 +42509,8 @@
       "Multimodal",
       "Sentiment Analysis",
       "Fairness & Ethics",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -42788,9 +42653,9 @@
     "tags": [
       "AI Safety",
       "GNNs",
-      "Artificial Intelligence",
       "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -43416,8 +43281,8 @@
       "AI Agents",
       "Robotics",
       "Evaluation",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -45209,9 +45074,9 @@
     "tags": [
       "Self-Supervised",
       "Evaluation",
-      "Artificial Intelligence",
+      "Human-Computer Interaction",
       "Machine Learning",
-      "Human-Computer Interaction"
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -45257,8 +45122,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Distributed Computing",
-      "Machine Learning"
+      "Machine Learning",
+      "Distributed Computing"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -45626,8 +45491,8 @@
       "AI Safety",
       "Info Extraction",
       "Evaluation",
-      "Computer Vision",
-      "Machine Learning"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -45762,8 +45627,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Multi-Agent Systems",
-      "Human-Computer Interaction"
+      "Human-Computer Interaction",
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -46101,8 +45966,8 @@
       "Prompting",
       "Self-Supervised",
       "Evaluation",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -46123,53 +45988,6 @@
     "read_this_if": "Read this if you are a beginner and want to understand recent progress in Prompting.",
     "url": "https://arxiv.org/abs/2607.07500",
     "difficulty": "beginner"
-  },
-  {
-    "id": "arxiv:2612.41843",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation",
-    "abstract": "Long-term user retention is a critical objective in short-video recommendation. However, accurately optimizing retention remains challenging because users exhibit diverse behavioral patterns with different pathways toward long-term engagement. The same interaction signal may reflect different levels of long-term value for different users, making retention attribution difficult under a unified modeling paradigm. Moreover, reliable retention outcomes require a delayed observation window, whereas real-time interactions provide fresh but incomplete feedback, creating an inherent trade-off between label completeness and model responsiveness. To address these challenges, we propose GR-MARC (Group-Robust Multi-Attribution Reward Calibration), a unified framework for long-term retention optimization. GR-MARC leverages a delayed-feedback offline data stream with mature revisit labels to train a multi-attribution reward model, capturing complementary dimensions of long-term user value. To model behavioral heterogeneity, we introduce behavior-based user grouping and group-specific Meta adaptation for personalized reward estimation. Furthermore, group $χ^2$-DRO improves robustness across heterogeneous groups by emphasizing under-optimized populations, while contrastive teacher-student transfer enables knowledge sharing across related groups. To bridge delayed supervision and real-time decision making, GR-MARC calibrates the online policy with offline long-term rewards and optimizes session-level objectives through a GRPO-based calibration mechanism. Offline evaluations on a public benchmark dataset demonstrate improved model performance under chronological replay. Online A/B testing in a production short-video recommendation system further achieves a 0.048% relative improvement in user retention, validating the effectiveness of GR-MARC for real-world long-term value optimization.",
-    "authors": [
-      "Dezhao Yang",
-      "Jingnan Bai",
-      "Xiping Ni",
-      "Yinxiao Yu",
-      "Xiaoshuang Chen"
-    ],
-    "year": 2026,
-    "published_date": "2026-12-25",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2612.41843",
-    "pdf_url": "https://arxiv.org/pdf/2612.41843",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "RLHF",
-      "Evaluation",
-      "Information Retrieval"
-    ],
-    "paper_type": "benchmark",
-    "difficulty_level": "L3",
-    "difficulty_reason": "Advanced topic (RLHF) requiring graduate-level background.",
-    "maturity_stage": "emerging",
-    "paper_score": 2.9,
-    "read_first_score": 5.24,
-    "content_potential_score": 1.5,
-    "interestingness_score": 2.2,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Long-term user retention is a critical objective in short-video recommendation. However, accurately optimizing retention remains challenging because users exhibit diverse behavioral patterns with different pathways toward long-term engagement.",
-    "key_contribution": "To address these challenges, we propose GR-MARC (Group-Robust Multi-Attribution Reward Calibration), a unified framework for long-term retention optimization.",
-    "why_it_matters": "GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation improves how systems find and rank relevant information at scale.",
-    "content_hook": "A new paper that could change how we think about RLHF.",
-    "one_line_takeaway": "To address these challenges, we propose GR-MARC (Group-Robust Multi-Attribution Reward Calibration), a unified…",
-    "biggest_caveat": "bution difficult under a unified modeling paradigm.",
-    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in RLHF.",
-    "url": "https://arxiv.org/abs/2612.41843",
-    "difficulty": "advanced"
   },
   {
     "id": "arxiv:2604.20921",
@@ -46340,6 +46158,53 @@
     "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in LLMs.",
     "url": "https://arxiv.org/abs/2612.44179",
     "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2612.41843",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation",
+    "abstract": "Long-term user retention is a critical objective in short-video recommendation. However, accurately optimizing retention remains challenging because users exhibit diverse behavioral patterns with different pathways toward long-term engagement. The same interaction signal may reflect different levels of long-term value for different users, making retention attribution difficult under a unified modeling paradigm. Moreover, reliable retention outcomes require a delayed observation window, whereas real-time interactions provide fresh but incomplete feedback, creating an inherent trade-off between label completeness and model responsiveness. To address these challenges, we propose GR-MARC (Group-Robust Multi-Attribution Reward Calibration), a unified framework for long-term retention optimization. GR-MARC leverages a delayed-feedback offline data stream with mature revisit labels to train a multi-attribution reward model, capturing complementary dimensions of long-term user value. To model behavioral heterogeneity, we introduce behavior-based user grouping and group-specific Meta adaptation for personalized reward estimation. Furthermore, group $χ^2$-DRO improves robustness across heterogeneous groups by emphasizing under-optimized populations, while contrastive teacher-student transfer enables knowledge sharing across related groups. To bridge delayed supervision and real-time decision making, GR-MARC calibrates the online policy with offline long-term rewards and optimizes session-level objectives through a GRPO-based calibration mechanism. Offline evaluations on a public benchmark dataset demonstrate improved model performance under chronological replay. Online A/B testing in a production short-video recommendation system further achieves a 0.048% relative improvement in user retention, validating the effectiveness of GR-MARC for real-world long-term value optimization.",
+    "authors": [
+      "Dezhao Yang",
+      "Jingnan Bai",
+      "Xiping Ni",
+      "Yinxiao Yu",
+      "Xiaoshuang Chen"
+    ],
+    "year": 2026,
+    "published_date": "2026-12-25",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2612.41843",
+    "pdf_url": "https://arxiv.org/pdf/2612.41843",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "RLHF",
+      "Evaluation",
+      "Information Retrieval"
+    ],
+    "paper_type": "benchmark",
+    "difficulty_level": "L3",
+    "difficulty_reason": "Advanced topic (RLHF) requiring graduate-level background.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 5.24,
+    "content_potential_score": 1.5,
+    "interestingness_score": 2.2,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Long-term user retention is a critical objective in short-video recommendation. However, accurately optimizing retention remains challenging because users exhibit diverse behavioral patterns with different pathways toward long-term engagement.",
+    "key_contribution": "To address these challenges, we propose GR-MARC (Group-Robust Multi-Attribution Reward Calibration), a unified framework for long-term retention optimization.",
+    "why_it_matters": "GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation improves how systems find and rank relevant information at scale.",
+    "content_hook": "A new paper that could change how we think about RLHF.",
+    "one_line_takeaway": "To address these challenges, we propose GR-MARC (Group-Robust Multi-Attribution Reward Calibration), a unified…",
+    "biggest_caveat": "bution difficult under a unified modeling paradigm.",
+    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in RLHF.",
+    "url": "https://arxiv.org/abs/2612.41843",
+    "difficulty": "advanced"
   },
   {
     "id": "arxiv:2612.40017",
@@ -46711,8 +46576,8 @@
       "LLMs",
       "AI Agents",
       "Dialogue",
-      "Distributed Computing",
-      "Machine Learning"
+      "Machine Learning",
+      "Distributed Computing"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -47512,8 +47377,8 @@
       "LLMs",
       "MoE",
       "Info Extraction",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -47875,8 +47740,8 @@
     "topics": [],
     "tags": [
       "Artificial Intelligence",
-      "Machine Learning",
-      "Neural Networks"
+      "Neural Networks",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -48096,9 +47961,9 @@
     "tags": [
       "LLMs",
       "Info Extraction",
+      "Human-Computer Interaction",
       "Artificial Intelligence",
-      "Multi-Agent Systems",
-      "Human-Computer Interaction"
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -48607,6 +48472,142 @@
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in ASR.",
     "url": "https://arxiv.org/abs/2611.16919",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "arxiv:2611.16947",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "SignalAudit-QD: A Reproducible Audit Resource for External Signals in AI-Query Forecasting",
+    "abstract": "SignalAudit-QD is a reproducible audit resource for testing whether a dated public signal adds information beyond query history in a fixed 20-term U.S. AI panel. It aligns two archived Google Trends extractions with eight USPTO AI-patent publication streams and releases origin-indexed predictions, paired losses, provenance, executable tests, and tamper-evident run manifests. Both inputs are retrospective reconstructions obtained after the modeled 2020--2023 origins; the task is therefore a pseudo-origin assay within frozen measurement vintages, not a historical deployment simulation. In the designated one-month comparison, adding a two-component patent block to a level ridge changes macro mean absolute error by +0.0012 Trends points, with conditional 95% moving-block interval [-0.0363,+0.0387]. This establishes neither aggregate benefit nor equivalence. Alternative dimensions, semantic mapping, patent definitions, a second extraction, and a three-month horizon remain unresolved; persistence-anchored and nonlinear hosts instead show model-specific worsening, tiny for the anchored fit. Matched timing controls expose availability assumptions, while a planted-signal assay detects only the largest tested injection. A within-query high-interest alert demonstrates the released interface but not online utility. The contribution is a bounded negative case study and an extensible evidence schema for auditing external-signal claims in temporal information retrieval.",
+    "authors": [
+      "Amir Rafe",
+      "Iman Jamshidi",
+      "Gourab Sil",
+      "Subasish Das"
+    ],
+    "year": 2026,
+    "published_date": "2026-11-12",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2611.16947",
+    "pdf_url": "https://arxiv.org/pdf/2611.16947",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "IR",
+      "Information Retrieval"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 3.81,
+    "content_potential_score": 1.0,
+    "interestingness_score": 1.95,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "SignalAudit-QD is a reproducible audit resource for testing whether a dated public signal adds information beyond query history in a fixed 20-term U.S. AI panel.",
+    "key_contribution": "Alternative dimensions, semantic mapping, patent definitions, a second extraction, and a three-month horizon remain unresolved; persistence-anchored and nonlinear hosts instead show model-specific worsening, tiny for the anchored fit.",
+    "why_it_matters": "SignalAudit-QD: A Reproducible Audit Resource for External Signals in AI-Query Forecasting improves how systems find and rank relevant information at scale.",
+    "content_hook": "A new paper that could change how we think about IR.",
+    "one_line_takeaway": "Alternative dimensions, semantic mapping, patent definitions, a second extraction, and a three-month horizon remain…",
+    "biggest_caveat": "but not online utility.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in IR.",
+    "url": "https://arxiv.org/abs/2611.16947",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "arxiv:2611.14467",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "A Theory of Policy Optimization in Post-Training: Coverage Collapse and Reference Resets",
+    "abstract": "Policy optimization is central to language model post-training, yet principled guidance remains limited. We revisit its theoretical foundations to identify algorithms that learn near-optimal policies using total samples and gradient steps governed by the base model's response coverage, a measure of how readily it generates optimal responses. We call such algorithms coverage-preserving. This guarantee captures the goal of amplifying capabilities accessible through sampling from the base model.   (1) Coverage collapse. REINFORCE, the basis for PPO and GRPO, can drive the probability of optimal responses to near zero, even as reward improves. This coverage collapse stalls optimization, and convergence can require exponentially many steps despite good initial coverage. The failure arises even with exact gradients and persists under KL regularization to the base model.   (2) Reference resets. We show that repeatedly resetting the KL reference to the most recent policy mitigates coverage collapse. We formalize this intervention in Approximate Policy Mirror Descent (APMD), a meta-algorithm that approximately solves a sequence of KL-regularized RL subproblems. APMD enables stronger regularization, making each subproblem easier to solve, while reference resets allow convergence to global optimality.   (3) Coverage-preserving algorithms. For softmax linear policies over pretrained features, we use APMD to establish the first global convergence guarantees showing that widely used families of post-training algorithms are coverage-preserving. These include stylized PPO and GRPO variants with explicit KL regularization and reference resets, and squared-loss algorithms that implement them implicitly, including those used to train the Kimi models.   These results clarify how regularization, clipping, and objective choice affect the sampling and optimization costs of post-training.",
+    "authors": [
+      "Audrey Huang",
+      "Nan Jiang",
+      "Sham M. Kakade",
+      "Sadhika Malladi",
+      "Akshay Krishnamurthy",
+      "Dylan J. Foster"
+    ],
+    "year": 2026,
+    "published_date": "2026-11-10",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2611.14467",
+    "pdf_url": "https://arxiv.org/pdf/2611.14467",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "RLHF",
+      "Machine Learning"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L1",
+    "difficulty_reason": "Survey, tutorial, or introductory material — accessible to beginners.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 6.83,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Policy optimization is central to language model post-training, yet principled guidance remains limited. We revisit its theoretical foundations to identify algorithms that learn near-optimal policies using total samples and gradient steps governed by the base model's response coverage, a measure of how readily it generates optimal responses.",
+    "key_contribution": "We show that repeatedly resetting the KL reference to the most recent policy mitigates coverage collapse.",
+    "why_it_matters": "A Theory of Policy Optimization in Post-Training: Coverage Collapse and Reference Resets represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about RLHF.",
+    "one_line_takeaway": "We show that repeatedly resetting the KL reference to the most recent policy mitigates coverage collapse.",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a beginner and want to understand recent progress in RLHF.",
+    "url": "https://arxiv.org/abs/2611.14467",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "arxiv:2611.10028",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Beyond Hash Matching: AI-Based Detection of Previously Unidentified CSAM and its Legal Implications in the EU",
+    "abstract": "The detection of previously unidentified Child Sexual Abuse Material (CSAM) remains a significant challenge for law enforcement authorities, online service providers, and child protection organizations, as traditional hash-matching technologies are primarily designed to identify previously verified material. This paper reviews and classifies existing AI-based technologies that could complement hash-based approaches and support the detection, analysis, and prioritization of potentially harmful content. The reviewed approaches are organized into three categories: real-time image and video analysis, image and video classification and tagging, and AI-based behavioral monitoring. A comparative analysis examines the capabilities, limitations, and potential integration of general-purpose computer vision platforms, content moderation services, and specialized CSAM detection tools within existing detection workflows. An experimental evaluation was conducted using Google Cloud Vision AI and Sightengine to investigate sexual-content classification and child-adult age estimation. The results highlight differences in classification taxonomies and outputs across providers, as well as significant limitations in age classification, particularly for adolescents. These findings highlight the importance of using AI-based assessments as complementary tools for analysis and prioritization, rather than as definitive determination of CSAM. Finally, the paper examines the relevant European Union regulatory framework, with particular attention to the EU AI Act, the General Data Protection Regulation (GDPR), fundamental rights, transparency, accountability, and human oversight. The legal analysis highlights how regulatory obligations and safeguards may differ depending on the deployment context, potentially creating inconsistencies across interconnected detection and reporting workflows.",
+    "authors": [
+      "Emmanouela Kokolaki",
+      "Georgios Samaritakis",
+      "Paraskevi Fragopoulou"
+    ],
+    "year": 2026,
+    "published_date": "2026-11-05",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2611.10028",
+    "pdf_url": "https://arxiv.org/pdf/2611.10028",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Artificial Intelligence",
+      "Computer Vision"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 4.01,
+    "content_potential_score": 1.55,
+    "interestingness_score": 2.23,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "The detection of previously unidentified Child Sexual Abuse Material (CSAM) remains a significant challenge for law enforcement authorities, online service providers, and child protection organizations, as traditional hash-matching technologies are primarily designed to identify previously verified material. This paper reviews and classifies existing AI-based technologies that could complement hash-based approaches and support the detection, analysis, and prioritization of potentially harmful content.",
+    "key_contribution": "The detection of previously unidentified Child Sexual Abuse Material (CSAM) remains a significant challenge for law enforcement authorities, online service providers, and child protection organizations, as traditional hash-matching technologies are primarily designed to identify previously verified material.",
+    "why_it_matters": "Beyond Hash Matching: AI-Based Detection of Previously Unidentified CSAM and its Legal Implications in the EU advances machine perception, enabling better visual understanding in real-world applications.",
+    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
+    "one_line_takeaway": "The detection of previously unidentified Child Sexual Abuse Material (CSAM) remains a significant challenge for law…",
+    "biggest_caveat": "limitations in age classification, particularly for adolescents.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Artificial Intelligence.",
+    "url": "https://arxiv.org/abs/2611.10028",
     "difficulty": "intermediate"
   }
 ]
