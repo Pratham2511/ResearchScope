@@ -61,7 +61,7 @@
         "Reasoning",
         "Fine-Tuning",
         "QA",
-        "Machine Learning"
+        "Artificial Intelligence"
       ],
       "paper_score": 3.73,
       "read_first_score": 5.21,
@@ -137,9 +137,9 @@
     "momentum_score": 6.37,
     "paper_count": 7,
     "topics": [
-      "Reactive oxygen species",
       "Redox",
-      "Hydroxide"
+      "Hydroxide",
+      "Chemistry"
     ],
     "reason": "Rising researcher with momentum score 6.4/10."
   },
@@ -147,26 +147,26 @@
     "lab_id": "meta_ai__fair",
     "name": "Meta AI (FAIR)",
     "momentum_score": 10.0,
-    "paper_count": 3944,
+    "paper_count": 3940,
     "topics": [
-      "Achromatic lens",
-      "Single-mode optical fiber",
-      "Optics"
+      "Optics",
+      "Materials science",
+      "Achromatic lens"
     ]
   },
   "emerging_trend": {
     "topic_id": "evaluation",
     "name": "Evaluation",
     "trend_score": 10.0,
-    "paper_count": 8488,
+    "paper_count": 8440,
     "gap_summary": "No explicit gaps extracted yet for Evaluation."
   },
   "research_gap": {
-    "gap_id": "51f3db9d-f4b1-4bef-b2f4-653627f6866c",
+    "gap_id": "66b23c58-ab69-4583-8a71-f671b5cd712c",
     "topic": "LLMs",
     "title": "Challenging to collect at scale",
     "description": "challenging to collect at scale, we propose careful design choices to construct synthetic preference datasets for personalization, generating over 1M synthetic personalized preferences using publicly available LLMs.",
-    "frequency": 2058,
+    "frequency": 2047,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "gap_type": "explicit"
   }
