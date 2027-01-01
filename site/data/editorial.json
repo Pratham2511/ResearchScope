@@ -132,41 +132,41 @@
     "paper_url": "https://arxiv.org/abs/2608.02271"
   },
   "breakout_author": {
-    "author_id": "chong_cheng",
-    "name": "Chong Cheng",
-    "momentum_score": 6.37,
-    "paper_count": 7,
+    "author_id": "chuanxiao_xiao",
+    "name": "Chuanxiao Xiao",
+    "momentum_score": 6.48,
+    "paper_count": 8,
     "topics": [
-      "Redox",
-      "Hydroxide",
-      "Chemistry"
+      "Heterojunction",
+      "Energy conversion efficiency",
+      "Phase (matter)"
     ],
-    "reason": "Rising researcher with momentum score 6.4/10."
+    "reason": "Rising researcher with momentum score 6.5/10."
   },
   "rising_lab": {
     "lab_id": "meta_ai__fair",
     "name": "Meta AI (FAIR)",
     "momentum_score": 10.0,
-    "paper_count": 3940,
+    "paper_count": 11608,
     "topics": [
-      "Optics",
-      "Materials science",
-      "Achromatic lens"
+      "Achromatic lens",
+      "Single-mode optical fiber",
+      "Materials science"
     ]
   },
   "emerging_trend": {
-    "topic_id": "evaluation",
-    "name": "Evaluation",
+    "topic_id": "computer_science",
+    "name": "Computer Science",
     "trend_score": 10.0,
-    "paper_count": 8440,
-    "gap_summary": "No explicit gaps extracted yet for Evaluation."
+    "paper_count": 34836,
+    "gap_summary": "No explicit gaps extracted yet for Computer Science."
   },
   "research_gap": {
-    "gap_id": "66b23c58-ab69-4583-8a71-f671b5cd712c",
+    "gap_id": "e13eca17-f138-47f5-9bfb-4431e7e8962b",
     "topic": "LLMs",
     "title": "Challenging to collect at scale",
     "description": "challenging to collect at scale, we propose careful design choices to construct synthetic preference datasets for personalization, generating over 1M synthetic personalized preferences using publicly available LLMs.",
-    "frequency": 2047,
+    "frequency": 6870,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "gap_type": "explicit"
   }
